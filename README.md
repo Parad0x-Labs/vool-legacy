@@ -1,11 +1,9 @@
 > [!IMPORTANT]
-> **VOOL Legacy — The original architecture**
+> **ARCHIVED LEGACY PYTHON ARCHITECTURE (`v0.8.x`) — SUPERSEDED BY [VOOL GOBLIN `v1.0` (`Parad0x-Labs/vool`)](https://github.com/Parad0x-Labs/vool)**
 >
-> This repository contains the original VOOL architecture and remains available under the MIT license as an open-source historical and technical reference.
+> **VOOL Goblin `v1.0` is now LIVE:** **[https://github.com/Parad0x-Labs/vool](https://github.com/Parad0x-Labs/vool)** (`Apache-2.0` — clean-sheet zero-`npm` Node.js 22 + native Rust/Tauri v2 desktop workstation, `<40K` core engine LOC, hybrid Post-Quantum TLS, `83.4%–97.2%` KV prompt caching, and `14/16` (`88%`) H2H win rate across Local, Claude Haiku 5.5, and GPT-6 Luna).
 >
-> Active development is transitioning to **VOOL 1.0 GOBLIN**, a ground-up architectural rebuild currently undergoing final validation.
->
-> Existing releases, installation instructions, documentation, and contributor acknowledgements remain available. **[v0.8.1-beta](https://github.com/Parad0x-Labs/vool/releases/tag/v0.8.1-beta)** is the final published legacy release. [Browse all releases](https://github.com/Parad0x-Labs/vool/releases).
+> This `vool-legacy` repository preserves the retired `0.8.x` Python beta (`MIT`) and its historical November 2026 pre-`0.8.0` benchmarks as an open-source reference. **[v0.8.1-beta](https://github.com/Parad0x-Labs/vool-legacy/releases/tag/v0.8.1-beta)** was the final legacy release.
 
 <p align="center">
   <img src="docs/assets/vool-flag-banner.png" alt="VOOL flag — your machine, your agent" width="100%" />
