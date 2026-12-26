@@ -1,9 +1,11 @@
 > [!IMPORTANT]
-> **ARCHIVED LEGACY PYTHON ARCHITECTURE (`v0.8.x`) — SUPERSEDED BY [VOOL GOBLIN `v1.0` (`Parad0x-Labs/vool`)](https://github.com/Parad0x-Labs/vool)**
+> **ARCHIVED LEGACY PYTHON BETA (`v0.8.x`) — MOVED TO [VOOL GOBLIN `v1.0.9` (`Parad0x-Labs/vool`)](https://github.com/Parad0x-Labs/vool)**
 >
-> **VOOL Goblin `v1.0` is now LIVE:** **[https://github.com/Parad0x-Labs/vool](https://github.com/Parad0x-Labs/vool)** (`Apache-2.0` — clean-sheet zero-`npm` Node.js 22 + native Rust/Tauri v2 desktop workstation, `<40K` core engine LOC, hybrid Post-Quantum TLS, `83.4%–97.2%` KV prompt caching, and `14/16` (`88%`) H2H win rate across Local, Claude Haiku 5.5, and GPT-6 Luna).
+> ⭐ **Starred `vool-legacy` earlier? Please drop a ★ Star on our active clean-sheet repository → [`github.com/Parad0x-Labs/vool`](https://github.com/Parad0x-Labs/vool)**
 >
-> This `vool-legacy` repository preserves the retired `0.8.x` Python beta (`MIT`) and its historical November 2026 pre-`0.8.0` benchmarks as an open-source reference. **[v0.8.1-beta](https://github.com/Parad0x-Labs/vool-legacy/releases/tag/v0.8.1-beta)** was the final legacy release.
+> [![Star Parad0x-Labs/vool on GitHub](https://img.shields.io/github/stars/Parad0x-Labs/vool?style=for-the-badge&label=%E2%98%85_Star_Active_Repo_(Parad0x--Labs%2Fvool)&labelColor=1c1917&color=f59e0b)](https://github.com/Parad0x-Labs/vool) [![Download VOOL Goblin v1.0.9](https://img.shields.io/github/v/release/Parad0x-Labs/vool?style=for-the-badge&label=Download_macOS,_Windows_%26_Linux&color=ea580c&labelColor=1c1917)](https://github.com/Parad0x-Labs/vool/releases/latest)
+>
+> **VOOL Goblin `v1.0.9`** (`Apache-2.0`) replaces this Python `0.8.x` prototype with a zero-`npm` Node.js 22 + native Rust/Tauri v2 desktop workstation (`<43 MiB`, `~115 MiB` RAM) for **macOS, Windows 10/11, and Linux**, featuring hybrid Post-Quantum TLS (`X25519MLKEM768`), `83.4%–97.2%` KV prompt caching, 1-click CUDA/Metal local LLM bootstrap, and self-forged Seatbelt skills. This `vool-legacy` repo remains online strictly as a historical `0.8.1-beta` archive.
 
 <p align="center">
   <img src="docs/assets/vool-flag-banner.png" alt="VOOL flag — your machine, your agent" width="100%" />
